@@ -1,0 +1,30 @@
+{
+  "name": "tolk-jetton-blueprint",
+  "version": "0.1.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "build": "npx blueprint build --all",
+    "test": "jest",
+    "run": "npx blueprint run",
+    "lint": "eslint .",
+    "fmt": "prettier -w ."
+  },
+  "dependencies": {
+    "@ton/blueprint": "^0.42.0",
+    "@ton/core": "^0.62.0",
+    "@ton/ton": "^16.1.0"
+  },
+  "devDependencies": {
+    "@ton/sandbox": "^0.41.0",
+    "@ton/test-utils": "^0.12.0",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^25.0.1",
+    "eslint": "^9.39.2",
+    "jest": "^30.2.0",
+    "prettier": "^3.7.4",
+    "ts-jest": "^29.4.6",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
